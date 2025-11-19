@@ -38,7 +38,7 @@ The input data must be in a SAS-formatted dataset. Depending on the AHRQ QI soft
 * Discharge quarter and year
 * Unique identifiers for the record and the hospital
 
-**Chapter 3: Data Elements and Coding Conventions** of the [SAS QI Software Instructions and Data Dictionary](https://qualityindicators.ahrq.gov/Downloads/Software/SAS/V2024/Software_Inst_SASQI_v2024.0.1_September_2024.pdf) provides a description of select data elements and coding conventions and **Appendix F: Input Variables** provides a full list of required data fields and formats for input data files.
+**Chapter 3: Data Elements and Coding Conventions** of the [SAS QI Software Instructions and Data Dictionary](https://qualityindicators.ahrq.gov/Downloads/Software/SAS/V2025/Software_Inst_SASQI_v2025_August_2025.pdf) provides a description of select data elements and coding conventions and **Appendix F: Input Variables** provides a full list of required data fields and formats for input data files.
 
 ---
 
@@ -66,4 +66,4 @@ underscores in the format *XXI_TYPE_PURPOSE*.sas.
     * OBSERVED, which creates observed rates; and
     * RISKADJ, which creates risk-adjusted and sometimes smoothed rates.
 
-Processing steps, variable naming conventions, and files included in the software package are described in **Chapter 2: Quick Reference** of the [SAS QI Software Instructions and Data Dictionary](https://qualityindicators.ahrq.gov/Downloads/Software/SAS/V2024/Software_Inst_SASQI_v2024.0.1_September_2024.pdf). Detailed SAS program descriptions, including steps to modify and save command statements in SAS programs, are included in **Chapter 5: SAS Program Descriptions**.
+Processing steps, variable naming conventions, and files included in the software package are described in **Chapter 2: Quick Reference** of the [SAS QI Software Instructions and Data Dictionary](https://qualityindicators.ahrq.gov/Downloads/Software/SAS/V2025/Software_Inst_SASQI_v2025_August_2025.pdf). Detailed SAS program descriptions, including steps to modify and save command statements in SAS programs, are included in **Chapter 5: SAS Program Descriptions**.
